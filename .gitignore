@@ -1,0 +1,4 @@
+/raw/
+/.wow-update-*/
+__pycache__/
+*.py[cod]
