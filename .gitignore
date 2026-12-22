@@ -2,3 +2,4 @@
 /.wow-update-*/
 __pycache__/
 *.py[cod]
+/.openidea/
