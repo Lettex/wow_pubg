@@ -1,0 +1,34 @@
+# PUBG Mobile WOW Editor Pro manual
+
+> Unofficial English snapshot of the editor guides and Lua API for Release4.7.0. API generated 2026-12-14T11:06:00.790716.
+
+Separate manual editor setup from Lua implementation. Client-side scripts still belong in the Lua part of the answer.
+Check the target project's Lua declarations when the snapshot omits a runtime or base class.
+
+## Start here
+
+- [Complete index](INDEX.md): All guides, wrappers, examples and known gaps in this snapshot.
+- [Agent instructions](AGENTS.md): How to verify a call and cite the source.
+
+## Editor setup
+
+- [Editor guides](INDEX.md#editor): Find the objects, presets and bindings the creator must configure.
+- [Attach a script to an Actor](editor/362.md): Connect an editor object to Lua.
+
+## Lua implementation
+
+- [Project layout](api/guides/317.md): Choose the script and runtime side.
+- [Lifecycle callbacks](api/guides/323.md): Choose when server code runs.
+- [Presets](api/guides/319.md): Check whether a call takes an ID or an AssetRef.
+- [API usage](api/guides/275.md): Check dot and colon syntax.
+- [L1 domain APIs](INDEX.md#l1): Find an operation and check its runtime.
+- [L2 classes and value types](INDEX.md#l2): Follow base classes for inherited methods and fields.
+- [Event subscriptions](api/guides/318.md): Distinguish listener filters from callback arguments.
+- [Events](api/Events.md): Verify event IDs and callback parameter order.
+- [Types](api/Types.md): Check primitive and preset types.
+- [Enums](api/Enums.md): Look up exact enum values.
+
+## Optional
+
+- [Lua examples](INDEX.md#examples): Compare a call with the published sample code.
+- [Release notes](INDEX.md#release-notes): Check changes across editor versions.

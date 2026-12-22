@@ -2,7 +2,7 @@
 
 An unofficial, searchable English snapshot of the [WOW Editor manual](https://www.pubgmobile.com/en/event/wowapiwiki/#/). Use it to look up Lua methods, check which side of the game can call them, and find the editor steps that make a script work.
 
-**[Browse the complete index](INDEX.md)** for the release, API generation date, guides, wrappers and Lua examples. [AGENTS.md](AGENTS.md) explains how to answer questions from these sources and check a call against a game project.
+**[Browse the complete index](INDEX.md)** for the release, API generation date, guides, wrappers and Lua examples. Agents can start with [llms.txt](llms.txt) for a short list of entry points and use [AGENTS.md](AGENTS.md) to check a call against a game project.
 
 ## Where to start
 
@@ -24,7 +24,7 @@ Maintainers need Python 3.10+ and, for downloads, curl. Run from the repository 
 ```sh
 python3 update.py             # Download the English manual and build the docs
 python3 update.py --offline   # Rebuild from an existing local raw/ cache
-python3 -B -m unittest        # Check links and coverage
+python3 -B -m unittest        # Check llms.txt against the snapshot, even without raw/
 ```
 
-The cache in `raw/` is ignored by Git. A fresh clone needs one online update before an offline rebuild. The updater prepares the snapshot in a temporary directory before publishing the generated files. It removes obsolete pages listed in the previous index. Review the release in [INDEX.md](INDEX.md) and the Git diff before committing. Keep hand-written guidance in README.md and AGENTS.md. Changes to the index and generated reference belong in [update.py](update.py).
+The cache in `raw/` is ignored by Git. A fresh clone needs one online update before an offline rebuild. The updater prepares the snapshot in a temporary directory before publishing the generated files. It removes obsolete pages listed in the previous index. Review the release in [INDEX.md](INDEX.md) and the Git diff before committing. Keep hand-written guidance in README.md and AGENTS.md. Both update modes regenerate INDEX.md, llms.txt and the reference from [update.py](update.py).
